@@ -41,3 +41,18 @@ app-example
 # generated native folders
 /ios
 /android
+
+node_modules/
+.expo/
+.expo-shared/
+android/.gradle/
+android/app/build/
+android/build/
+android/local.properties
+android/.idea/
+ios/
+.env
+.env.*
+*.keystore
+*.jks
+.DS_Store
